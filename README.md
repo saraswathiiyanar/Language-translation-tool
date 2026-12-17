@@ -22,4 +22,10 @@ A simple and responsive Language Translation Tool built using HTML and CSS. This
 
 Saraswathi I
 
+B.Tech Information Technology Student
+
+GitHub: https://github.com/saraswathiiyanar
+
+LinkedIn: https://www.linkedin.com/in/saraswathi-i-956843359
+
 
